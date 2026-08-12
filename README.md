@@ -61,3 +61,20 @@ git commit -m "Initial commit"
 git branch -M main
 git remote add origin (URL)
 git push -u origin main
+   git Commits and strategy:
+  Used present tense in commit messages "Add"
+Kept commits focused on single logical change
+         git messages:
+   git commit -m "Add HTML assignment"
+git commit -m Update index page
+git commit -m "Fix HTML errors"
+git commit -m Add navigation links
+git commit -m Update README
+
+Version Control Importance:
+     Tracks changes, enables collaboration, provides backup.
+
+6.Code quality and best practices
+    1.I checked my HTML for correct properly closed and nested tags,and tested it in a web browser to identify and correct errors.
+    2.I followed best practices such as using proper indentation, element names, formatting, and organizing the HTML into clear sections. I also used semantic HTML elements and kept the code simple and easy to read.
+    3.If I had more time, I would improve my website by adding CSS to make the design more attractive and responsive, improving the navigation, adding more interactive features with JavaScript, and testing the website on different devices and browsers. I would also improve the accessibility and overall user experience.
