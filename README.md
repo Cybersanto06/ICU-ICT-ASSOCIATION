@@ -12,11 +12,11 @@ This is a website for the Information and Communication University ICT Associati
   Answers
 
  1. Which 5 elements did you find most challenging to implement and why?
-1. Form Validation - Implementing proper form validation with required attributes.
-2. Semantic Structure - Deciding which semantic elements to use.
-3. Table Implementation** - Creating an accessible table.
-4. Navigation - Making navigation links work smoothly.
-5. Form Elements - Combining different form elements.
+   . Form Validation - Implementing proper form validation with required attributes.
+   . Semantic Structure - Deciding which semantic elements to use.
+  . Table Implementation** - Creating an accessible table.
+  . Navigation - Making navigation links work smoothly.
+   . Form Elements - Combining different form elements.
 
  2. How did you use semantic elements?
 - `<header>` - For the top section with logo and navigation
@@ -47,11 +47,11 @@ Testing: Used browser DevTools, checked all links, validated HTML.
 Challenges & Solutions:
 -Challenges & Solutions:
 
-1. Navigation links not scrolling to correct sections - Added id attributes to each section matching the href values (e.g., id="about" for href="#about").
+   . Navigation links not scrolling to correct sections - Added id attributes to each section matching the href values (e.g., id="about" for href="#about").
 
-2. Form validation wasn't working properly - Added required attribute to essential fields and used type="email" for built-in browser validation.
+   . Form validation wasn't working properly - Added required attribute to essential fields and used type="email" for built-in browser validation.
 
-3. Structuring content with semantic elements - Used section for grouping content, article for self-contained content, and aside for supplementary content like the vision statement.
+   . Structuring content with semantic elements - Used section for grouping content, article for self-contained content, and aside for supplementary content like the vision statement.
 
 5. Git & GitHub Implementation
 Git Commands:
@@ -75,6 +75,6 @@ Version Control Importance:
      Tracks changes, enables collaboration, provides backup.
 
 6.Code quality and best practices
-    1.I checked my HTML for correct properly closed and nested tags,and tested it in a web browser to identify and correct errors.
-    2.I followed best practices such as using proper indentation, element names, formatting, and organizing the HTML into clear sections. I also used semantic HTML elements and kept the code simple and easy to read.
-    3.If I had more time, I would improve my website by adding CSS to make the design more attractive and responsive, improving the navigation, adding more interactive features with JavaScript, and testing the website on different devices and browsers. I would also improve the accessibility and overall user experience.
+    .I checked my HTML for correct properly closed and nested tags,and tested it in a web browser to identify and correct errors.
+    .I followed best practices such as using proper indentation, element names, formatting, and organizing the HTML into clear sections. I also used semantic HTML elements and kept the code simple and easy to read.
+     .If I had more time, I would improve my website by adding CSS to make the design more attractive and responsive, improving the navigation, adding more interactive features with JavaScript, and testing the website on different devices and browsers. I would also improve the accessibility and overall user experience.
